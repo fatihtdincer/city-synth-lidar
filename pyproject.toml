@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "city_synth_lidar"
+version = "0.3.0"
+description = "Synthetic city planner with LiDAR exporter"
+readme = "README.md"
+license = "PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE.md", "NOTICE.md"]
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6",
+    "pyvista",
+    "pyvistaqt",
+    "pyproj",
+    "laspy",
+    "numpy",
+    "trimesh",
+]
+
+[project.optional-dependencies]
+raytrace = [
+    "embreex",
+]
+cuda11 = [
+    "cupy-cuda11x",
+]
+cuda12 = [
+    "cupy-cuda12x",
+]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[project.scripts]
+city-synth-lidar = "city_synth_lidar.app:main"
+city-synth-lidar-cli = "city_synth_lidar.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["city_synth_lidar*"]
+
+[tool.setuptools.package-data]
+"city_synth_lidar.ui" = ["icons/*.svg"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]

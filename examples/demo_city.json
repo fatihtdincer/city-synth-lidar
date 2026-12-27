@@ -1,0 +1,1710 @@
+{
+  "crs": {
+    "epsg": null
+  },
+  "entities": [
+    {
+      "name": "road_ns_1",
+      "kind": "road",
+      "transform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "centerline": [
+          [
+            -80.0,
+            -80.0,
+            0.0
+          ],
+          [
+            -80.0,
+            80.0,
+            0.0
+          ]
+        ],
+        "width": 8.0
+      },
+      "id": "6513270e-269e-4d37-b2a7-4de452e6b438"
+    },
+    {
+      "name": "road_ew_1",
+      "kind": "road",
+      "transform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "centerline": [
+          [
+            -80.0,
+            -80.0,
+            0.0
+          ],
+          [
+            80.0,
+            -80.0,
+            0.0
+          ]
+        ],
+        "width": 8.0
+      },
+      "id": "d23f0824-128b-4f33-8c5c-7fd0a6a3a450"
+    },
+    {
+      "name": "road_ns_2",
+      "kind": "road",
+      "transform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "centerline": [
+          [
+            -40.0,
+            -80.0,
+            0.0
+          ],
+          [
+            -40.0,
+            80.0,
+            0.0
+          ]
+        ],
+        "width": 8.0
+      },
+      "id": "9531985d-5d9d-49f8-9818-e811892f902b"
+    },
+    {
+      "name": "road_ew_2",
+      "kind": "road",
+      "transform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "centerline": [
+          [
+            -80.0,
+            -40.0,
+            0.0
+          ],
+          [
+            80.0,
+            -40.0,
+            0.0
+          ]
+        ],
+        "width": 8.0
+      },
+      "id": "36f675cc-81e7-4ef5-a8e2-5d940ed90475"
+    },
+    {
+      "name": "road_ns_3",
+      "kind": "road",
+      "transform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "centerline": [
+          [
+            0.0,
+            -80.0,
+            0.0
+          ],
+          [
+            0.0,
+            80.0,
+            0.0
+          ]
+        ],
+        "width": 8.0
+      },
+      "id": "6b0d549b-6f03-475a-9600-a35a099950d8"
+    },
+    {
+      "name": "road_ew_3",
+      "kind": "road",
+      "transform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "centerline": [
+          [
+            -80.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "width": 8.0
+      },
+      "id": "8d116ece-1738-47d9-bd9c-172411e20b8f"
+    },
+    {
+      "name": "road_ns_4",
+      "kind": "road",
+      "transform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "centerline": [
+          [
+            40.0,
+            -80.0,
+            0.0
+          ],
+          [
+            40.0,
+            80.0,
+            0.0
+          ]
+        ],
+        "width": 8.0
+      },
+      "id": "90c192cf-d3ac-44af-8f21-ddb66cad4a26"
+    },
+    {
+      "name": "road_ew_4",
+      "kind": "road",
+      "transform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "centerline": [
+          [
+            -80.0,
+            40.0,
+            0.0
+          ],
+          [
+            80.0,
+            40.0,
+            0.0
+          ]
+        ],
+        "width": 8.0
+      },
+      "id": "a170b338-3926-4059-b28c-105d1fb17c23"
+    },
+    {
+      "name": "road_ns_5",
+      "kind": "road",
+      "transform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "centerline": [
+          [
+            80.0,
+            -80.0,
+            0.0
+          ],
+          [
+            80.0,
+            80.0,
+            0.0
+          ]
+        ],
+        "width": 8.0
+      },
+      "id": "0fd630f1-f29d-4da9-953f-48f1a09f76b5"
+    },
+    {
+      "name": "road_ew_5",
+      "kind": "road",
+      "transform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "centerline": [
+          [
+            -80.0,
+            80.0,
+            0.0
+          ],
+          [
+            80.0,
+            80.0,
+            0.0
+          ]
+        ],
+        "width": 8.0
+      },
+      "id": "0cb1e29c-658c-4a14-95e6-0af593bd04cf"
+    },
+    {
+      "name": "building_roof_08_sawtooth_11",
+      "kind": "building",
+      "transform": {
+        "position": [
+          -60.0,
+          -60.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": "data/assets/buildings/building_roof_08_sawtooth.obj",
+      "metadata": {
+        "asset_name": "building_roof_08_sawtooth",
+        "fallback": null
+      },
+      "id": "4a23d596-2217-4ead-9bc4-96cb8e81973e"
+    },
+    {
+      "name": "demo_tree_cylinder_12",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          -74.0,
+          -74.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "1e27a1c0-8a6a-43ec-a4ed-e6a46b4cb242"
+    },
+    {
+      "name": "demo_tree_cylinder_13",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          -46.0,
+          -46.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "d0eda82f-8f6d-4558-8ef8-aa3892276658"
+    },
+    {
+      "name": "building_roof_23_sawtooth_14",
+      "kind": "building",
+      "transform": {
+        "position": [
+          -60.0,
+          -20.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": "data/assets/buildings/building_roof_23_sawtooth.obj",
+      "metadata": {
+        "asset_name": "building_roof_23_sawtooth",
+        "fallback": null
+      },
+      "id": "a38fd547-923a-4369-94e3-bf911a61dbe2"
+    },
+    {
+      "name": "demo_tree_cylinder_15",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          -74.0,
+          -34.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "8c38fb29-18f1-45d2-9f55-7203301850c5"
+    },
+    {
+      "name": "demo_tree_cylinder_16",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          -46.0,
+          -6.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "0f4205b4-907a-40c3-9012-f037b64ce422"
+    },
+    {
+      "name": "building_roof_21_shed_17",
+      "kind": "building",
+      "transform": {
+        "position": [
+          -60.0,
+          20.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": "data/assets/buildings/building_roof_21_shed.obj",
+      "metadata": {
+        "asset_name": "building_roof_21_shed",
+        "fallback": null
+      },
+      "id": "6d76b07e-881e-4162-ae2e-b1547f150524"
+    },
+    {
+      "name": "demo_tree_cylinder_18",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          -74.0,
+          6.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "95e761d1-7731-4f10-906b-f2efc6f87718"
+    },
+    {
+      "name": "demo_tree_cylinder_19",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          -46.0,
+          34.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "4cbd87ad-5c90-4958-b403-e430ec66a787"
+    },
+    {
+      "name": "building_roof_08_sawtooth_20",
+      "kind": "building",
+      "transform": {
+        "position": [
+          -60.0,
+          60.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": "data/assets/buildings/building_roof_08_sawtooth.obj",
+      "metadata": {
+        "asset_name": "building_roof_08_sawtooth",
+        "fallback": null
+      },
+      "id": "14f4733f-3e7d-4bfb-87a2-ea20b2f14c94"
+    },
+    {
+      "name": "demo_tree_cylinder_21",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          -74.0,
+          46.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "7ebff206-8673-4721-8cdd-2055930d6eaf"
+    },
+    {
+      "name": "demo_tree_cylinder_22",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          -46.0,
+          74.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "72e6cc3a-babc-4d20-97ee-05cde00902c7"
+    },
+    {
+      "name": "building_roof_10_dome_23",
+      "kind": "building",
+      "transform": {
+        "position": [
+          -20.0,
+          -60.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": "data/assets/buildings/building_roof_10_dome.obj",
+      "metadata": {
+        "asset_name": "building_roof_10_dome",
+        "fallback": null
+      },
+      "id": "2a3af4d4-6b0a-48e8-830e-07bc1e398f10"
+    },
+    {
+      "name": "demo_tree_cylinder_24",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          -34.0,
+          -74.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "eeeacbe2-26e8-4555-9790-f82ec1d3fcff"
+    },
+    {
+      "name": "demo_tree_cylinder_25",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          -6.0,
+          -46.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "f646e1f4-0a09-4c97-abf4-6c697d2caf82"
+    },
+    {
+      "name": "building_roof_23_sawtooth_26",
+      "kind": "building",
+      "transform": {
+        "position": [
+          -20.0,
+          -20.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": "data/assets/buildings/building_roof_23_sawtooth.obj",
+      "metadata": {
+        "asset_name": "building_roof_23_sawtooth",
+        "fallback": null
+      },
+      "id": "ca02135e-92b1-43f2-8ede-0d7ac3baea9e"
+    },
+    {
+      "name": "demo_tree_cylinder_27",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          -34.0,
+          -34.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "57124242-5051-41cc-917f-9acae01f5057"
+    },
+    {
+      "name": "demo_tree_cylinder_28",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          -6.0,
+          -6.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "7f26144b-9828-4fcd-99a5-4a7bb1fee08f"
+    },
+    {
+      "name": "building_roof_20_gambrel_29",
+      "kind": "building",
+      "transform": {
+        "position": [
+          -20.0,
+          20.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          90.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": "data/assets/buildings/building_roof_20_gambrel.obj",
+      "metadata": {
+        "asset_name": "building_roof_20_gambrel",
+        "fallback": null
+      },
+      "id": "f1d69ed6-17f5-4837-9708-20fe119a72d1"
+    },
+    {
+      "name": "demo_tree_cylinder_30",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          -34.0,
+          6.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "aa05e11a-b271-4945-b95e-8229451abd81"
+    },
+    {
+      "name": "demo_tree_cylinder_31",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          -6.0,
+          34.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "b394fb36-bb2d-420f-8f88-080b10a3d6b2"
+    },
+    {
+      "name": "building_roof_10_dome_32",
+      "kind": "building",
+      "transform": {
+        "position": [
+          -20.0,
+          60.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          90.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": "data/assets/buildings/building_roof_10_dome.obj",
+      "metadata": {
+        "asset_name": "building_roof_10_dome",
+        "fallback": null
+      },
+      "id": "e3151288-62c3-4a4f-b774-eb5248db40af"
+    },
+    {
+      "name": "demo_tree_cylinder_33",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          -34.0,
+          46.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "f0ce5835-05c6-4f07-98d5-563dab2cd31e"
+    },
+    {
+      "name": "demo_tree_cylinder_34",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          -6.0,
+          74.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "9c653938-2b05-47e6-9aff-b2297631a992"
+    },
+    {
+      "name": "building_roof_04_mansard_35",
+      "kind": "building",
+      "transform": {
+        "position": [
+          20.0,
+          -60.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          90.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": "data/assets/buildings/building_roof_04_mansard.obj",
+      "metadata": {
+        "asset_name": "building_roof_04_mansard",
+        "fallback": null
+      },
+      "id": "49952399-c4aa-4ac1-b7dc-76fb0f17a300"
+    },
+    {
+      "name": "demo_tree_cylinder_36",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          6.0,
+          -74.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "65dc9f50-3f63-4f83-bd05-61e6211c70cf"
+    },
+    {
+      "name": "demo_tree_cylinder_37",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          34.0,
+          -46.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "7f1b103c-df15-42b0-aab4-77d26415479c"
+    },
+    {
+      "name": "building_roof_03_hip_38",
+      "kind": "building",
+      "transform": {
+        "position": [
+          20.0,
+          -20.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": "data/assets/buildings/building_roof_03_hip.obj",
+      "metadata": {
+        "asset_name": "building_roof_03_hip",
+        "fallback": null
+      },
+      "id": "4720771f-8ca8-4811-a6d2-287672fdf202"
+    },
+    {
+      "name": "demo_tree_cylinder_39",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          6.0,
+          -34.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "6e36aab0-d1bc-42d9-a30d-977ee2257159"
+    },
+    {
+      "name": "demo_tree_cylinder_40",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          34.0,
+          -6.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "b4d66a3a-4746-4a4d-8cdb-305fdd2e1609"
+    },
+    {
+      "name": "building_roof_14_stepped_41",
+      "kind": "building",
+      "transform": {
+        "position": [
+          20.0,
+          20.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          90.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": "data/assets/buildings/building_roof_14_stepped.obj",
+      "metadata": {
+        "asset_name": "building_roof_14_stepped",
+        "fallback": null
+      },
+      "id": "f52ddf5d-6164-49c9-a25a-7605aec6f024"
+    },
+    {
+      "name": "demo_tree_cylinder_42",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          6.0,
+          6.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "2d1c9af0-153e-4c2a-a6a2-c0bd3b1287ff"
+    },
+    {
+      "name": "demo_tree_cylinder_43",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          34.0,
+          34.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "3bbbe9ea-a894-4c89-bb61-867626bb7dbd"
+    },
+    {
+      "name": "building_roof_01_flat_44",
+      "kind": "building",
+      "transform": {
+        "position": [
+          20.0,
+          60.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          90.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": "data/assets/buildings/building_roof_01_flat.obj",
+      "metadata": {
+        "asset_name": "building_roof_01_flat",
+        "fallback": null
+      },
+      "id": "43435cc5-2eae-45cf-96d0-cc5fd4c28c2e"
+    },
+    {
+      "name": "demo_tree_cylinder_45",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          6.0,
+          46.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "6b4013ef-254b-4c4e-810c-4759482c9cbc"
+    },
+    {
+      "name": "demo_tree_cylinder_46",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          34.0,
+          74.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "90fbbd11-9c1c-4af7-9e87-66ed88daf401"
+    },
+    {
+      "name": "building_roof_11_barrel_vault_47",
+      "kind": "building",
+      "transform": {
+        "position": [
+          60.0,
+          -60.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": "data/assets/buildings/building_roof_11_barrel_vault.obj",
+      "metadata": {
+        "asset_name": "building_roof_11_barrel_vault",
+        "fallback": null
+      },
+      "id": "f341e07a-83f7-4f16-9bf4-a8b2b0c4312d"
+    },
+    {
+      "name": "demo_tree_cylinder_48",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          46.0,
+          -74.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "bd628881-ad1b-42db-a7ab-e1c29e1a8ef4"
+    },
+    {
+      "name": "demo_tree_cylinder_49",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          74.0,
+          -46.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "def88334-e647-4b8f-b4e6-9a5d0dd27a65"
+    },
+    {
+      "name": "building_roof_26_barrel_vault_50",
+      "kind": "building",
+      "transform": {
+        "position": [
+          60.0,
+          -20.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          90.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": "data/assets/buildings/building_roof_26_barrel_vault.obj",
+      "metadata": {
+        "asset_name": "building_roof_26_barrel_vault",
+        "fallback": null
+      },
+      "id": "1a81682c-64e5-4cad-a623-7a0465e7e423"
+    },
+    {
+      "name": "demo_tree_cylinder_51",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          46.0,
+          -34.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "0fef7928-6683-4886-a260-cd0b7b45145c"
+    },
+    {
+      "name": "demo_tree_cylinder_52",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          74.0,
+          -6.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "3571810a-fc13-4d0d-913d-b17d30cbc97d"
+    },
+    {
+      "name": "building_roof_15_curved_modern_53",
+      "kind": "building",
+      "transform": {
+        "position": [
+          60.0,
+          20.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": "data/assets/buildings/building_roof_15_curved_modern.obj",
+      "metadata": {
+        "asset_name": "building_roof_15_curved_modern",
+        "fallback": null
+      },
+      "id": "0d75985d-99c9-4309-970d-c1951c2442f9"
+    },
+    {
+      "name": "demo_tree_cylinder_54",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          46.0,
+          6.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "26b94c7f-9118-4b16-800f-49c81a358ca0"
+    },
+    {
+      "name": "demo_tree_cylinder_55",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          74.0,
+          34.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "5d158a2f-f2ee-4e45-99f9-919c895fd7b3"
+    },
+    {
+      "name": "building_roof_21_shed_56",
+      "kind": "building",
+      "transform": {
+        "position": [
+          60.0,
+          60.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": "data/assets/buildings/building_roof_21_shed.obj",
+      "metadata": {
+        "asset_name": "building_roof_21_shed",
+        "fallback": null
+      },
+      "id": "9d33a01c-353c-431c-9fd4-3f371200339d"
+    },
+    {
+      "name": "demo_tree_cylinder_57",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          46.0,
+          46.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "4093f6de-a268-4a87-a607-679d6050914a"
+    },
+    {
+      "name": "demo_tree_cylinder_58",
+      "kind": "tree",
+      "transform": {
+        "position": [
+          74.0,
+          74.0,
+          0.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "asset_path": null,
+      "metadata": {
+        "asset_name": "demo_tree_cylinder",
+        "fallback": "cylinder"
+      },
+      "id": "5d39d0a8-9a2e-480f-98ee-8571f4998d7c"
+    }
+  ],
+  "export_params": {
+    "density_pts_per_m2": 20.0,
+    "seed": 42,
+    "noise_range_sigma": 0.02,
+    "noise_xy_sigma": 0.05,
+    "dropout_rate": 0.02,
+    "use_cuda": false,
+    "flight_mode": "grid_flightlines",
+    "sensor_model": "airborne_fan",
+    "sensor_preset": "DJI_L2",
+    "altitude_m": 80.0,
+    "fov_deg": 70.0,
+    "tile_size_m": 80.0,
+    "platform_speed_mps": 5.0,
+    "trajectory_csv_path": null,
+    "max_returns": 5,
+    "min_return_energy": 0.01,
+    "beam_divergence_mrad": 0.35,
+    "export_ground_truth": true,
+    "export_trajectory": true,
+    "export_bboxes": true
+  },
+  "layer_visibility": {
+    "buildings": true,
+    "trees": true,
+    "roads": true
+  }
+}

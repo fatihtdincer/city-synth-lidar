@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+
+# Uygulamanın ürettiği dosyalar
+data/cache/
+data/exports/
+data/logs/
+data/scenes/
+*.las
+*.laz
+*.npy
